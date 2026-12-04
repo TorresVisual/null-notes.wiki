@@ -73,6 +73,7 @@
 - [Cram mode](study/cram-mode.md)
 - [Deck view](study/deck-view.md)
 - [Schedulers: SM-2 and FSRS](study/schedulers.md)
+- [Courses](study/courses.md)
 - [One-click cards from tasks and callouts](study/one-click-cards.md)
 
 **[Mobile](mobile/index.md)**
@@ -114,8 +115,10 @@
 - [End-to-end tests](testing/e2e-tests.md)
 - [Accessibility and visual baselines](testing/accessibility-and-visual-baselines.md)
 - [Markdown round-trip corpus](testing/markdown-round-trip-corpus.md)
+- [Course fixture](testing/course-fixture.md)
 - [Rust tests, fuzzing and benchmarks](testing/rust-tests-fuzz-and-bench.md)
 - [PDF corpus check](testing/pdf-corpus-check.md)
+- [Note generation eval](testing/note-eval.md)
 - [Null IDE extension check](testing/extension-check.md)
 - [Wiki link check](testing/wiki-link-check.md)
 
